@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><!-- Surname First Name, Section Code, HTML Output --></title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>\
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #fff7f7;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* HEADER */
+        header {
+            font-family: 'Poppins', sans-serif;
+            background-color: #ffdce5;
+            padding: 40px 20px;
+            text-align: center;
+            border-bottom-left-radius: 40px;
+            border-bottom-right-radius: 40px;
+        }
+        header h1 {
+            font-size: 36px;
+            margin: 0;
+            color: #ff6584;
+            font-weight: bold;
+        }
+        header img {
+            width: 180px;
+            margin-top: 20px;
+            border-radius: 20px;
+            border: 5px solid white;
+        }
+
+        /* SECTION CARD */
+        .card {
+            background: white;
+            margin: 40px auto;
+            padding: 30px;
+            width: 90%;
+            max-width: 1000px;
+            border-radius: 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #ff6584;
+            margin-top: 0;
+        }
+
+        /* FLEX PANELS */
+        .two-column {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+        .col {
+            flex: 1;
+            min-width: 250px;
+        }
+
+        ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        ul li {
+            background-color: #ffe8ef;
+            margin: 5px 0;
+            padding: 10px;
+            border-radius: 10px;
+            color: #ff3366;
+            font-weight: 600;
+        }
+
+        /* PROJECT IMAGES */
+        .project-img {
+            width: 250px;
+            border-radius: 15px;
+            margin: 10px;
+        }
+
+        /* HOBBY PARAGRAPHS */
+        p strong {
+            color: #ff3366;
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>DANIELLE GONZALES</h1>
+       <img src="formal.jpg" alt="Formal Picture">
+    </header>
+
+    <!-- INTRO -->
+    <div class="card">
+        <h2>Overview / Introduction:</h2>
+             <p>    “Hi! I’m Danielle Gonzales, a BTVTED student majoring in VGD (Visual Graphics and Design). I’m passionate about   exploring different creative and hands-on projects, especially those that allow me to combine art, technology, and visual storytelling. I love experimenting with design concepts, trying out new tools, and improving my skills in layout, illustration, and digital graphics.
+
+             Working with my classmates is something I truly enjoy because it gives me the chance to share ideas, collaborate, and learn from different perspectives. Every project challenges me to think creatively and push myself to do better. As a future designer, I’m excited to keep growing, discovering new techniques, and building designs that reflect my style and passion.”
+</p>
+    </div>
+
+    <!-- CONTACT + SKILLS -->
+    <div class="card">
+        <h2>Contact Information & Skills:</h2>
+        <div class="two-column">
+
+            <div class="col">
+                <h3>Contact Information:</h3>
+                <p>Email: danielgatch332@gmail.com</p>
+                <p>Phone: 09554812924</p>
+                <p>Social Media: <a href="https://www.facebook.com/luv6lle" target="_blank">Danielle Gonzales</a></p>
+            </div>
+
+            <div class="col">
+                <h3>Skills:</h3>
+                <ul>
+                    <li><strong>Drawing</strong> – I enjoy sketching creative ideas.</li>
+                    <li><strong>Painting</strong> – I express myself through colors and art.</li>
+                    <li><strong>Dancing</strong> – I like moving to music and staying active.</li>
+                    <li><strong>Music</strong> – Music inspires me and helps me relax.</li>
+
+
+
+                </ul>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- HOBBIES -->
+    <div class="card">
+        <h2>Hobbies / Interests:</h2>
+        <p><strong>Listening to Music:</strong> One of my favorite hobbies is listening to music. I’ve loved music ever since I was young—it helps me relax, focus, and express my emotions. Over the years, music has become my constant companion, whether I’m studying, traveling, or simply taking a break. It inspires my creativity and often motivates me during my design projects.
+</p>
+        <p><strong>Painting:</strong> Painting is another hobby that I truly enjoy. I started painting when I was younger, first experimenting with simple brushes and basic colors. Over time, it became a way for me to express my ideas and emotions visually. I paint whenever I feel inspired or when I need a creative outlet, and it has helped me improve both my artistic techniques and patience.
+
+ </p>
+    </div>
+
+    <!-- EDUCATION -->
+    <div class="card">
+        <h2>Education & Achievements:</h2>
+        <p> I graduated from Senior High School with honors, which reflects my dedication and commitment to my academic growth. Throughout my studies, I consistently aimed to balance creativity with discipline, allowing me to excel both in classroom tasks and artistic projects. My achievements motivate me to continue working hard as I pursue my degree in Visual Graphics and Design.</p>
+    </div>
+
+    <!-- PROJECTS -->
+   <div class="card">
+    <h2>Projects / Portfolio</h2>
+    
+    <!-- Group Project -->
+    <h3>Group Art Portfolio Website</h3>
+    <p>This website was a collaborative project that I created with my groupmates to serve as a digital portfolio showcasing the artworks we have produced. It highlights our individual and collective creativity, featuring a variety of pieces including sketches, digital illustrations, and experimental art projects. The site is organized into galleries, allowing visitors to explore each category and gain insight into our creative process, inspirations, and design techniques. Through this project, we aimed to present our artistic growth in a visually appealing, user-friendly format, while also practicing teamwork, web design, and project management skills. This portfolio reflects our dedication to the arts and our passion for sharing our creations with a wider audience.</p>
+    <p><a href="https://muhamadzandro.wixsite.com/my-site-10" target="_blank">Visit Our Group Portfolio Website</a></p>
+
+    <!-- Personal Project -->
+    <h3>Personal Art Portfolio Website</h3>
+    <p>This website is my personal digital portfolio showcasing my own artworks, including paintings, drawings, and sketches. It highlights my individual artistic style, creativity, and development over time. The site is designed to provide a visually engaging experience, allowing visitors to explore my work and gain insight into my inspiration and artistic process. This portfolio serves as a platform to share my passion for art and creativity with a wider audience.</p>
+    <p><a href="https://mjudeandrei26.wixsite.com/art-showcase-1" target="_blank">Visit My Personal Art Portfolio Website</a></p>
+
+    <h3>Computer Laboratory Rules Poster</h3>
+    <img src="LabRules.jpg" class="project-img" alt="Rules Poster">
+</div>
+
+
+
+</body>
+</html>
